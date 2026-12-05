@@ -1,14 +1,12 @@
 project:
   output-dir: _docs
-
 website:
-  title: "Software_Tools"
-  site-url: "https://bthek1.github.io/Software_Tools"
-  description: ""
+  title: Software_Tools
+  site-url: https://bthek1.github.io/Software_Tools
+  description: ''
   repo-branch: main
-  repo-url: "https://github.com/bthek1/Software_Tools"
-
+  repo-url: https://github.com/bthek1/Software_Tools
 format-links:
-  - html
-  - format: commonmark
-    text: Markdown
+- html
+- format: commonmark
+  text: Markdown
